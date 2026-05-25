@@ -1,0 +1,17 @@
+Hi {first_name},
+
+{icebreaker}
+
+I noticed you're working as a {title} at {company}.
+
+I'm a software developer focused on building scalable web applications, backend systems, APIs, and automation solutions that help businesses streamline workflows and improve operational efficiency.
+
+I’d love to connect and learn more about what your team is currently building at {company}.
+
+Portfolio:
+https://techifylabs.vercel.app/
+
+Looking forward to hearing from you.
+
+Regards,
+Amar Kumar Maity
